@@ -1,14 +1,17 @@
 # Główni winowajcy
 ## Opiekunowie projektu
 ### Główny opiekun
+* [DoS](https://github.com/JezSonic)
 ## Twórcy poziomów
-* kernik
+* [DoS](https://github.com/JezSonic)
 ## Maestro grafiki
-* OshQ
+* [DoS](https://github.com/JezSonic)
 ### Animacje
-* Maikha
+* [DoS](https://github.com/JezSonic)
 ### Poziomy
+* [DoS](https://github.com/JezSonic)
 ### UI
+* [DoS](https://github.com/JezSonic)
 ## Udźwiękowienie
 ### Poziomy
 * [DoS](https://github.com/JezSonic)
@@ -16,17 +19,14 @@
 N/A
 ### SFX
 * [DoS](https://github.com/JezSonic)
-## Twórca poziomów
 ## Niezawodni programiści
-* Torba
 * [DoS](https://github.com/JezSonic)
-* OshQ
-* Kandif
 ### UI
+* [DoS](https://github.com/JezSonic)
 ### Poziomy
-* [Torba](https://github.com/Janakanty)
+* [DoS](https://github.com/JezSonic)
 ### Postacie
-* kernik
+* [DoS](https://github.com/JezSonic)
 
 ***
 
@@ -45,10 +45,7 @@ lecz umożliwiają one również dodawanie tzw. "card'ów" z własnymi pomysłam
 ### main
 * Główna gałąź dla stabilnych wersji
 ### developer
-* Gałąź dla wersji rozwojowej, deweloperskiej, ktora nie jest w 100% stabilna
-### gałęzie własne
-* W tych gałęziach każdy z nas dodaje różne rzeczy, które po zatwierdzeniu pull requestu odpowiedniego mogą być mergowane do gałęzi "developer"
-***
+* Gałąź dla wersji rozwojowej, deweloperskiej, ktora nie jest w 100% stabilna***
 
 # Wnoszenie zmian
 ### Pull request
