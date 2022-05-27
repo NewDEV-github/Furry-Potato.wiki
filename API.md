@@ -137,3 +137,34 @@ Plays ending part of the currently being played song.
 ```gdscript
 AudioPlayer.play_song_ending()
 ```
+
+***
+
+## GameController
+### Introduction
+Controls information about the game
+### How it works
+It just.. contians set of variables determining some datas in currently runned game save
+***
+
+## OptionController
+### Introduction
+Handles all things related to game options
+### How it works
+This singleton loads options at start   
+Then while iterating it gets name for each option
+While iteration option is set by name and value by specified method(s)
+
+***
+
+## SaveController
+### Introduction
+Handles all things related to game saves
+### How it works
+While saving simply:
+1. Make itself sure that directory to save file exists, if no, then creates required directory
+2. Parses data and save pared data to configuration file
+
+While loading:
+1. Make itself sure that savefile exists, if no, treats error
+2. Loads file for given save name, parses data and sets appropriate variables in singletons and/or calls appropriate methods
